@@ -1,0 +1,57 @@
+
+.veg-page {
+  padding: 40px 6%;
+}
+
+.veg-page h1 {
+  color: #37852c;
+  margin-bottom: 10px;
+}
+
+.veg-page > p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.veg-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.veg-card {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #ddd;
+}
+
+.veg-card span {
+  font-size: 60px;
+}
+
+.veg-card h3 {
+  margin: 12px 0;
+}
+
+.veg-card p {
+  color: #888;
+}
+
+.veg-card button {
+  background: #37852c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+@media(max-width: 600px) {
+  .veg-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
