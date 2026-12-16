@@ -3,6 +3,7 @@ import React from "react";
 import "./veg.css";
 import { useDispatch } from "react-redux";
 import { addToCart } from "./CartSlice";
+import { ToastContainer ,toast} from "react-toastify";
 
 const vegetables = [
   { name: "Tomato", price: 30, icon: "🍅", qty: "500g" },
@@ -16,6 +17,8 @@ const vegetables = [
 function Veg() {
   let dispatch = useDispatch();
   return (
+    <>
+     <ToastContainer position= "top-right" autoClose={2000} />
     <div className="veg-page">
       <h1>Fresh Vegetables 🥦</h1>
       <p>Fresh vegetables for your healthy lifestyle.</p>
@@ -27,13 +30,15 @@ function Veg() {
             <h3>{item.name}</h3>
             <p>{item.qty}</p>
             <h3>₹{item.price}</h3>
-            <button onClick={() => dispatch(addToCart(item))}>
-              Add to Cart
-            </button>
+            <button onClick={() => {dispatch(addToCart(item));toast.success(`${item.name} added to cart!`);}}>  
+                Add to Cart
+              </button>
+
           </div>
         ))}
       </div>
     </div>
+    </>
   );
 }
 
