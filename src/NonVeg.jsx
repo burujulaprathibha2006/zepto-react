@@ -14,7 +14,7 @@ const products = [
   { name: "Brown Eggs", price: 85, icon: "🥚", qty: "6 pieces" }
 ];
 
-function NonVeg() {
+function Nonveg() {
   let dispatch = useDispatch();
   return (
     <> 
@@ -43,4 +43,4 @@ function NonVeg() {
   );
 }
 
-export default NonVeg;
+export default Nonveg;
