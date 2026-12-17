@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./Nonveg.css";
+import "./NonVeg.css";
 import { useDispatch } from "react-redux";
 import { addToCart } from "./CartSlice";
 import { ToastContainer,toast } from "react-toastify";
@@ -14,7 +14,7 @@ const products = [
   { name: "Brown Eggs", price: 85, icon: "🥚", qty: "6 pieces" }
 ];
 
-function Nonveg() {
+function NonVeg() {
   let dispatch = useDispatch();
   return (
     <> 
@@ -43,4 +43,4 @@ function Nonveg() {
   );
 }
 
-export default Nonveg;
+export default NonVeg;
