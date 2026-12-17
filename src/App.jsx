@@ -3,7 +3,7 @@ import React from "react";
 
 import Home from "./Home";
 import Veg from "./Veg";
-import Nonveg from "./Nonveg";
+import Nonveg from "./NonVeg";
 import Cart from "./Cart";
 
 import {
