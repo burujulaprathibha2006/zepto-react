@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./veg.css";
+import "./Veg.css";
 import { useDispatch } from "react-redux";
 import { addToCart } from "./CartSlice";
 import { ToastContainer ,toast} from "react-toastify";
